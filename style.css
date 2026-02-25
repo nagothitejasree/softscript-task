@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  text-align: center;
+}
+
+header {
+  background: #007BFF;
+  color: white;
+  padding: 15px;
+}
+
+.hero {
+  padding: 50px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #007BFF;
+  color: white;
+  border: none;
+}
+/* Page background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e6e6e6;
+  text-align: center;
+}
+
+/* Header */
+header {
+  background-color: #1976d2;
+  color: white;
+  padding: 20px 0;
+  font-size: 20px;
+}
+
+/* Center content */
+.container {
+  margin-top: 120px;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+p {
+  margin: 10px 0 20px;
+  color: #333;
+}
+
+/* Button */
+button {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+button:hover {
+  background-color: #125ea5;
+}
